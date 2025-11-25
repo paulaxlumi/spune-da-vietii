@@ -1,12 +1,238 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ro">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>SPUNE DA VIEȚII!</title>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>SPUNE DA VIEȚII! — Sprijin pentru părinți</title>
+  <meta name="description" content="Programe practice și suport pentru părinți ai copiilor cu dependențe și dificultăți emoționale." />
+  <style>
+    :root{
+      --bg: #f7f9f6;
+      --card: #ffffff;
+      --accent: #7aa57a; /* verde pastel */
+      --accent-2: #dfeee1; /* bej/verde deschis */
+      --muted: #6b7280;
+      --text: #0f172a;
+      --radius: 14px;
+      --container: 1120px;
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;background:var(--bg);color:var(--text);-webkit-font-smoothing:antialiased}
+    .container{max-width:var(--container);margin:0 auto;padding:0 18px}
+    header{background:linear-gradient(180deg,#fff,#fbfff8);border-bottom:1px solid rgba(15,23,42,0.04)}
+    .header-inner{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+    .brand h1{margin:0;color:var(--accent);font-size:20px}
+    .brand p{margin:0;color:var(--muted);font-size:13px}
+    nav a{margin-left:16px;text-decoration:none;color:var(--text);font-weight:600}
+    .nav-toggle{display:none}
+    .hero{padding:44px 0}
+    .hero-inner{display:flex;gap:28px;align-items:center}
+    .hero-card{width:360px;background:var(--card);padding:18px;border-radius:18px;box-shadow:0 10px 30px rgba(15,23,42,0.06);text-align:center}
+    .hero-card img{width:100%;height:200px;object-fit:cover;border-radius:10px}
+    h2{font-size:30px;margin:0 0 12px}
+    p.lead{color:var(--muted);margin:0 0 18px;line-height:1.5}
+    .btn{background:var(--accent);color:white;padding:10px 16px;border-radius:12px;text-decoration:none;font-weight:700;display:inline-block}
+    .btn-ghost{background:transparent;border:2px solid var(--accent);padding:9px 14px;border-radius:12px;color:var(--accent);font-weight:700;text-decoration:none}
+    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:18px}
+    .card{background:var(--card);padding:18px;border-radius:12px;box-shadow:0 8px 20px rgba(12,20,40,0.04)}
+    .program-title{display:flex;align-items:center;gap:10px}
+    .tag{background:var(--accent-2);color:var(--accent);padding:6px 10px;border-radius:999px;font-weight:700;font-size:13px}
+    .price{font-weight:800;color:var(--accent)}
+    .muted{color:var(--muted)}
+    section{padding:28px 0}
+    .two-col{display:flex;gap:28px;align-items:flex-start}
+    .about-quote{background:linear-gradient(180deg,#ffffff,#f6fff5);padding:16px;border-radius:12px;border:1px solid rgba(122,165,122,0.06)}
+    footer{padding:18px 0;border-top:1px solid rgba(15,23,42,0.04);margin-top:20px}
+    form{display:grid;gap:10px}
+    input,textarea,select{padding:10px;border-radius:10px;border:1px solid rgba(15,23,42,0.06);width:100%}
+    .small{font-size:13px;color:var(--muted)}
+    @media(max-width:1000px){.grid-3{grid-template-columns:repeat(2,1fr)}.hero-inner{flex-direction:column}.hero-card{width:100%}}
+    @media(max-width:640px){.grid-3{grid-template-columns:1fr}.two-col{flex-direction:column}.nav-toggle{display:block}nav{display:none}}
+  </style>
 </head>
 <body>
-<h1>SPUNE DA VIEȚII!</h1>
-<p>life.</p>
+  <header>
+    <div class="container header-inner">
+      <div class="brand">
+        <h1>SPUNE DA VIEȚII!</h1>
+        <p class="small">Sprijin pentru părinți — pași clari, resurse sigure.</p>
+      </div>
+      <nav class="nav">
+        <a href="#home">Acasă</a>
+        <a href="#despre">Despre</a>
+        <a href="#programe">Programe</a>
+        <a href="#resurse">Resurse</a>
+        <a href="#contact" class="btn-ghost">Contact</a>
+      </nav>
+      <button class="nav-toggle" aria-label="meniul">☰</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- HERO -->
+    <section id="home" class="hero">
+      <div class="hero-inner">
+        <div style="flex:1">
+          <div class="tag">Suport & Informare</div>
+          <h2>Recuperează legătura. Găsește pași clari pentru familia ta.</h2>
+          <p class="lead">Programe practice pentru părinți ai copiilor cu dependențe (substanțe, gaming, social media) și dificultăți emoționale. Planuri pas-cu-pas, workbook-uri și sprijin comunitar.</p>
+          <div style="margin-top:12px;display:flex;gap:12px;flex-wrap:wrap">
+            <a href="#programe" class="btn">Vezi programele</a>
+            <a href="#contact" class="btn-ghost">Înscrie-te</a>
+          </div>
+          <div style="margin-top:18px" class="muted small">Nu înlocuim evaluarea medicală — oferim sprijin educațional și organizăm trimitere către specialiști.</div>
+        </div>
+
+        <div class="hero-card" aria-hidden="true">
+          <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="familie discutand" />
+          <p class="small muted" style="margin-top:10px">6 module • Workbook PDF • Plan 30 zile • Sesiuni Q&amp;A</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- DESPRE -->
+    <section id="despre">
+      <div class="two-col">
+        <div style="flex:1">
+          <h3>Despre SPUNE DA VIEȚII!</h3>
+          <p class="muted">Suntem un grup dedicat părinților care caută soluții practice când copilul se confruntă cu dependențe sau probleme emoționale. Combinăm resurse validate, exerciții practice și legături cu servicii specializate din România.</p>
+          <ul class="small muted">
+            <li>Ghiduri practice și exerciții pentru părinți</li>
+            <li>Planuri clare de intervenție (30 de zile)</li>
+            <li>Acces la comunitate de părinți și sesiuni Q&amp;A</li>
+          </ul>
+        </div>
+        <div style="width:320px">
+          <div class="about-quote">
+            <strong>Viziune:</strong>
+            <p class="small muted" style="margin:6px 0 0">Să oferim părinților instrumente concrete ca să recâștige conexiunea cu copilul lor și să reducă riscurile asociate dependențelor.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROGRAME -->
+    <section id="programe">
+      <h3>Programe & Servicii</h3>
+      <p class="muted">Alege programul potrivit — fiecare include module video, workbook, checklist și întâlniri de grup.</p>
+
+      <div class="grid-3">
+        <article class="card">
+          <div class="program-title"><div class="tag">Program 1</div><h4 style="margin:0">Dependență de substanțe</h4></div>
+          <p class="small muted">Recunoaștere semne, pași de intervenție, colaborare cu clinici și plan de suport familial. Incl. ghid conversație și pași pentru tratament.</p>
+          <ul class="small muted"><li>6 module video</li><li>Workbook + scripturi conversație</li><li>Acces comunitate privată</li></ul>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-top:12px">
+            <span class="price">€199</span>
+            <div style="display:flex;gap:8px">
+              <a class="btn" href="#contact" onclick="prefill('Dependență de substanțe')">Înscrie-te</a>
+              <a class="btn-ghost" href="#resurse">Detalii</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="program-title"><div class="tag">Program 2</div><h4 style="margin:0">Coaching Emoțional pentru Părinți</h4></div>
+          <p class="small muted">Instrumente pentru reglarea emoțiilor, limite sănătoase și reconectare. Exerciții pentru părinți, fișe practice și sesiuni de coaching de grup.</p>
+          <ul class="small muted"><li>Plan 30 zile</li><li>Exerciții practice</li><li>Sesiune live Q&amp;A</li></ul>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-top:12px">
+            <span class="price">€129</span>
+            <div style="display:flex;gap:8px">
+              <a class="btn" href="#contact" onclick="prefill('Coaching Emoțional')">Înscrie-te</a>
+              <a class="btn-ghost" href="#resurse">Detalii</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="program-title"><div class="tag">Program 3</div><h4 style="margin:0">Ghid pentru Recuperare & Reconectare</h4></div>
+          <p class="small muted">Un program complet pentru familii: pași de reconstrucție a relațiilor, planuri de siguranță și recomandări de resurse profesionale.</p>
+          <ul class="small muted"><li>Module practice</li><li>Fișe pentru copil</li><li>Recomandări profesionale</li></ul>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-top:12px">
+            <span class="price">€149</span>
+            <div style="display:flex;gap:8px">
+              <a class="btn" href="#contact" onclick="prefill('Ghid Recuperare')">Înscrie-te</a>
+              <a class="btn-ghost" href="#resurse">Detalii</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- REZULTATE / BENEFICII -->
+    <section id="beneficii">
+      <h3>Ce câștigi lucrând cu noi</h3>
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:12px">
+        <div class="card"><h4 style="margin-top:0">Claritate</h4><p class="small muted">Pași concreți și ușor de aplicat.</p></div>
+        <div class="card"><h4 style="margin-top:0">Siguranță</h4><p class="small muted">Planuri pentru situații de risc și resurse de urgență.</p></div>
+        <div class="card"><h4 style="margin-top:0">Sprijin</h4><p class="small muted">Comunitate și sesiuni regulate cu părinți.</p></div>
+      </div>
+    </section>
+
+    <!-- RESURSE -->
+    <section id="resurse">
+      <h3>Resurse & Linii de ajutor</h3>
+      <ul class="small muted">
+        <li><strong>Agenția Națională Antidrog (ANAD)</strong> — rețea de centre și servicii de tratament (verifică centrul din județul tău).</li>
+        <li><strong>Narcotici Anonimi România</strong> — întâlniri și sprijin de grup.</li>
+        <li><strong>Linie support & consiliere</strong> — contacte locale și resurse online.</li>
+      </ul>
+      <p class="small">Pot genera liste PDF cu contacte pe județ la cerere.</p>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <h3>Contact & Înscrieri</h3>
+      <div style="display:grid;grid-template-columns:1fr 360px;gap:18px">
+        <div>
+          <form id="contactForm" action="https://formspree.io/f/your-form-id" method="POST">
+            <label class="small">Nume părinte<input type="text" name="nume" required></label>
+            <label class="small">Email<input type="email" name="email" required></label>
+            <label class="small">Telefon (opțional)<input type="text" name="telefon"></label>
+            <label class="small">Mesaj / Program de interes<textarea name="mesaj" rows="4" required>Interesat(ă) de: </textarea></label>
+            <div style="display:flex;gap:10px;margin-top:8px">
+              <button type="submit" class="btn">Trimite</button>
+              <button type="button" class="btn-ghost" onclick="contactEmail()">Trimite prin email</button>
+            </div>
+            <p class="small muted" style="margin-top:10px">Prin trimitere sunteți de acord cu politica noastră de confidențialitate. Pentru urgențe, sunați 112.</p>
+          </form>
+        </div>
+
+        <div style="background:var(--card);padding:16px;border-radius:12px;box-shadow:0 6px 18px rgba(15,23,42,0.04)">
+          <h4 style="margin:0 0 8px">Programări & suport</h4>
+          <p class="small muted" style="margin:0 0 10px">Trimite-ne mesaj sau email la <strong>contact@spune-da-vietii.ro</strong> (înlocuiește cu adresa ta reală).</p>
+          <p class="small"><strong>Opțiuni de plată:</strong> plată online (Stripe) sau transfer bancar (detalii după solicitare).</p>
+          <div style="margin-top:12px"><a class="btn" href="#programe">Începe acum</a></div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+        <div class="small">© <span id="year"></span> SPUNE DA VIEȚII</div>
+        <div class="small muted">Politica de confidențialitate • Termeni & Condiții</div>
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    function prefill(text){
+      const form = document.getElementById('contactForm');
+      form.mesaj.value = `Interesat(ă) de program: ${text}\\nVă rog să îmi trimiteți detalii despre înscriere.`;
+      window.location.hash = '#contact';
+      document.getElementById('contact').scrollIntoView({behavior:'smooth'});
+    }
+    function contactEmail(){
+      const form = document.getElementById('contactForm');
+      const name = form.nume.value || '';
+      const email = form.email.value || '';
+      const tel = form.telefon.value || '';
+      const mesaj = form.mesaj.value || '';
+      const subject = encodeURIComponent('Înscriere program / întrebare');
+      const body = encodeURIComponent(`Nume: ${name}%0AEmail: ${email}%0ATel: ${tel}%0A%0A${mesaj}`);
+      window.location.href = `mailto:contact@spune-da-vietii.ro?subject=${subject}&body=${body}`;
+    }
+  </script>
 </body>
 </html>
